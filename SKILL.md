@@ -1,6 +1,9 @@
 ---
 name: check-design
 description: Art-director review gate for every design the user ships — website, client demo, portfolio, carousel, poster, ad creative, app screen, banner. Score /100 across hierarchy, typography, spacing, colour, contrast/accessibility, alignment, imagery, CTA, mobile, anti-slop, brand fit, conversion. Prioritised fixes, pass/fail gate before delivery. International standards gate: WCAG 2.2 AA, Core Web Vitals, Nielsen heuristics, Material/HIG spacing, breakpoints, SEO/meta, performance budgets. Use before sending any demo/design to the user or a prospect, and when they ask review this design, check this, art director, design feedback.
+license: MIT
+author: Huzaifa Imran (github.com/huzicuvas)
+version: 1.1.0
 ---
 
 # Check Design
